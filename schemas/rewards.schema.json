@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lootlane.local/schemas/rewards.schema.json",
+  "title": "Lootlane Rewards Catalog",
+  "description": "Public digital rewards listings rendered by the static Lootlane website. Never store private claim codes or API keys here.",
+  "type": "object",
+  "required": ["schemaVersion", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "accessType",
+          "title",
+          "description",
+          "category",
+          "pointsCost",
+          "stockLabel",
+          "imagePath",
+          "publisherNote",
+          "eligibility",
+          "regionEligibility",
+          "expiresLabel",
+          "distributionInstructions",
+          "termsSummary",
+          "ctaLabel",
+          "featured",
+          "status",
+          "sortOrder"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "accessType": {
+            "type": "string",
+            "enum": ["free", "points"],
+            "description": "free = no survey required (0 LP); points = unlock with LP earned from surveys"
+          },
+          "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+          "description": { "type": "string", "minLength": 10, "maxLength": 600 },
+          "category": { "type": "string", "minLength": 2, "maxLength": 60 },
+          "pointsCost": { "type": "integer", "minimum": 0 },
+          "originalPointsCost": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Optional old LP price shown crossed out next to pointsCost when it is higher."
+          },
+          "stockLabel": { "type": "string", "maxLength": 60 },
+          "stockCount": { "type": "integer", "minimum": 0 },
+          "imagePath": { "type": "string" },
+          "publisherNote": { "type": "string", "maxLength": 140 },
+          "eligibility": { "type": "string", "maxLength": 140 },
+          "regionEligibility": { "type": "string", "maxLength": 100 },
+          "expiresLabel": { "type": "string", "maxLength": 80 },
+          "distributionInstructions": { "type": "string", "maxLength": 600 },
+          "termsSummary": { "type": "string", "maxLength": 400 },
+          "externalUrl": { "type": "string" },
+          "credentials": {
+            "type": "array",
+            "description": "Game account name and password pairs shown on the website claim window (set in Lootlane Studio).",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "accountName": { "type": "string" },
+                "accountPassword": { "type": "string" }
+              }
+            }
+          },
+          "ctaLabel": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "featured": { "type": "boolean" },
+          "status": { "type": "string", "enum": ["draft", "published", "archived"] },
+          "sortOrder": { "type": "integer", "minimum": 0 }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "accessType": { "const": "free" } } },
+            "then": { "properties": { "pointsCost": { "const": 0 } } }
+          },
+          {
+            "if": { "properties": { "accessType": { "const": "points" } } },
+            "then": { "properties": { "pointsCost": { "minimum": 1 } } }
+          }
+        ]
+      }
+    }
+  }
+}

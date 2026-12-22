@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lootlane.local/schemas/tasks.schema.json",
+  "title": "Lootlane Tasks & Interactive Surveys Catalog",
+  "description": "Public partner tasks and browser-playable interactive gaming surveys.",
+  "type": "object",
+  "required": ["schemaVersion", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "taskKind",
+          "title",
+          "description",
+          "category",
+          "rewardPoints",
+          "estimatedMinutes",
+          "difficulty",
+          "frequency",
+          "requirements",
+          "sponsorLabel",
+          "imagePath",
+          "regionEligibility",
+          "ageRequirement",
+          "startsLabel",
+          "expiresLabel",
+          "ctaLabel",
+          "featured",
+          "status",
+          "sortOrder"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "taskKind": { "type": "string", "enum": ["standard", "survey"] },
+          "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+          "description": { "type": "string", "minLength": 10, "maxLength": 600 },
+          "category": { "type": "string", "minLength": 2, "maxLength": 60 },
+          "rewardPoints": { "type": "integer", "minimum": 0 },
+          "estimatedMinutes": { "type": "integer", "minimum": 1, "maximum": 240 },
+          "difficulty": { "type": "string", "maxLength": 40 },
+          "frequency": { "type": "string", "maxLength": 40 },
+          "requirements": { "type": "string", "maxLength": 400 },
+          "sponsorLabel": { "type": "string", "maxLength": 100 },
+          "imagePath": { "type": "string" },
+          "regionEligibility": { "type": "string", "maxLength": 100 },
+          "ageRequirement": { "type": "string", "maxLength": 20 },
+          "startsLabel": { "type": "string", "maxLength": 60 },
+          "expiresLabel": { "type": "string", "maxLength": 60 },
+          "externalUrl": { "type": "string" },
+          "ctaLabel": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "featured": { "type": "boolean" },
+          "status": { "type": "string", "enum": ["draft", "published", "paused", "archived"] },
+          "sortOrder": { "type": "integer", "minimum": 0 },
+          "survey": {
+            "type": "object",
+            "required": ["shortTag", "badgeLabel", "questions", "verdicts"],
+            "additionalProperties": false,
+            "properties": {
+              "shortTag": { "type": "string", "minLength": 2, "maxLength": 20 },
+              "badgeLabel": { "type": "string", "minLength": 2, "maxLength": 40 },
+              "questions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "prompt", "options"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": { "type": "string", "minLength": 1 },
+                    "prompt": { "type": "string", "minLength": 5 },
+                    "options": {
+                      "type": "array",
+                      "minItems": 2,
+                      "items": {
+                        "type": "object",
+                        "required": ["id", "label", "reaction", "vibe"],
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": { "type": "string", "minLength": 1 },
+                          "label": { "type": "string", "minLength": 1 },
+                          "reaction": { "type": "string", "minLength": 1 },
+                          "vibe": { "type": "string", "enum": ["chaos", "chill", "tryhard", "goblin"] }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "verdicts": {
+                "type": "object",
+                "required": ["chaos", "chill", "tryhard", "goblin"],
+                "additionalProperties": false,
+                "properties": {
+                  "chaos": { "$ref": "#/$defs/verdict" },
+                  "chill": { "$ref": "#/$defs/verdict" },
+                  "tryhard": { "$ref": "#/$defs/verdict" },
+                  "goblin": { "$ref": "#/$defs/verdict" }
+                }
+              }
+            }
+          }
+        },
+        "if": {
+          "properties": { "taskKind": { "const": "survey" } }
+        },
+        "then": {
+          "required": ["survey"]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "verdict": {
+      "type": "object",
+      "required": ["vibe", "title", "tagline"],
+      "additionalProperties": false,
+      "properties": {
+        "vibe": { "type": "string", "enum": ["chaos", "chill", "tryhard", "goblin"] },
+        "title": { "type": "string", "minLength": 2 },
+        "tagline": { "type": "string", "minLength": 5 }
+      }
+    }
+  }
+}

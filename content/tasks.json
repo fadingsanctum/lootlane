@@ -1,0 +1,2045 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "gaming-preferences-survey",
+      "taskKind": "survey",
+      "title": "Gaming Preferences Survey ",
+      "description": "Help us map out what genres, playstyles, and weekend vibes players actually crave right now.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 400,
+      "estimatedMinutes": 9,
+      "difficulty": "In-Depth",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Cyberpunk 2077 · Player Research",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": true,
+      "status": "published",
+      "sortOrder": 1,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Player Profile",
+        "questions": [
+          {
+            "id": "genre",
+            "prompt": "You have one gloriously free Saturday. What are you launching first?",
+            "options": [
+              {
+                "id": "rpg",
+                "label": "Massive RPG where I talk to every NPC",
+                "reaction": "Respect. The main quest can wait another 40 hours.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "fps",
+                "label": "Sweaty competitive ranked matches",
+                "reaction": "Hope your desk survives the evening.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "cozy",
+                "label": "Cozy sim / farming / building vibes",
+                "reaction": "Peak mental health decision. Turnips await.",
+                "vibe": "chill"
+              },
+              {
+                "id": "coop",
+                "label": "Chaotic co-op with friends yelling on voice",
+                "reaction": "Zero strategy, maximum laughter.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "session",
+            "prompt": "How long is your typical “just a quick game” session really?",
+            "options": [
+              {
+                "id": "short",
+                "label": "30 minutes — I actually stop on time",
+                "reaction": "Mythical self-control detected.",
+                "vibe": "chill"
+              },
+              {
+                "id": "two_hr",
+                "label": "2 hours (and a cold cup of tea)",
+                "reaction": "Balanced. Slightly dehydrated, but balanced.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "sunrise",
+                "label": "Until birds start aggressively chirping",
+                "reaction": "That “one more turn” spell got you good.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "pause",
+                "label": "Pause menu open for 4 hours while browsing mods",
+                "reaction": "True PC gamer energy right there.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "platform",
+            "prompt": "Pick your ultimate gaming comfort setup:",
+            "options": [
+              {
+                "id": "pc",
+                "label": "PC + dual monitors + clicky keyboard",
+                "reaction": "Gotta keep that wiki tab open at all times.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "couch",
+                "label": "Console on the couch with a blanket",
+                "reaction": "Elite ergonomics and zero posture guilt.",
+                "vibe": "chill"
+              },
+              {
+                "id": "handheld",
+                "label": "Handheld mode in bed at midnight",
+                "reaction": "Careful not to drop it on your face.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "squad",
+                "label": "Whatever lets my whole squad cross-play",
+                "reaction": "The diplomat of the group chat.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "open-world-density",
+            "prompt": "In an open-world RPG like Cyberpunk 2077 or Red Dead Redemption 2, what hooks you most?",
+            "options": [
+              {
+                "id": "story-side",
+                "label": "Side quests better than the main story",
+                "reaction": "Night City energy. Main plot? Maybe next month.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "scenery",
+                "label": "Riding or driving around purely for the atmosphere",
+                "reaction": "Screenshot mode has claimed another hour.",
+                "vibe": "chill"
+              },
+              {
+                "id": "builds",
+                "label": "Min-maxing broken combat builds until bosses melt",
+                "reaction": "Spreadsheets out, stealth sniper ready.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "chaos-ai",
+                "label": "Testing how badly I can break city physics & AI",
+                "reaction": "Wanted level maxed before breakfast.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "dlc-value",
+            "prompt": "What actually convinces you to buy a big expansion like Phantom Liberty or Shadow of the Erdtree?",
+            "options": [
+              {
+                "id": "new-map",
+                "label": "A whole new brutal region to suffer through",
+                "reaction": "You definitely touch every glowing fog gate.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "lore",
+                "label": "Deeper story, characters, and endings",
+                "reaction": "Tears and 3-hour lore videos guaranteed.",
+                "vibe": "chill"
+              },
+              {
+                "id": "loot",
+                "label": "Dozens of absurd new weapons and armor sets",
+                "reaction": "Fashion Souls is the real endgame.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "friends",
+                "label": "Hype clips of friends dying instantly",
+                "reaction": "Misery loves co-op watch parties.",
+                "vibe": "chaos"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Squad Chaos Catalyst",
+            "tagline": "You turn every serious campaign into a highlight reel."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Zen Horizon Wanderer",
+            "tagline": "Good vibes, great soundtracks, zero tilted keyboards."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Frame-Perfect Tactician",
+            "tagline": "You optimize before breakfast and still top the lobby."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Curious Lore & Mod Explorer",
+            "tagline": "Every hidden door, side quest, and mod list fears you."
+          }
+        }
+      }
+    },
+    {
+      "id": "boss-fight-rage-o-meter",
+      "taskKind": "survey",
+      "title": "Boss Fight Rage-O-Meter",
+      "description": "Confess your boss-room habits, emergency cheese strats, and exact moment you lean forward in your chair.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 500,
+      "estimatedMinutes": 11,
+      "difficulty": "Challenge",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Elden Ring · Boss Room Poll",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": true,
+      "status": "published",
+      "sortOrder": 2,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Comedy Poll",
+        "questions": [
+          {
+            "id": "attempts",
+            "prompt": "The boss beats you with 1 HP left. What happens next?",
+            "options": [
+              {
+                "id": "sit_up",
+                "label": "Silently sit straight up and lock in",
+                "reaction": "Gamer posture activated. The boss is doomed.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "excuse",
+                "label": "Immediately blame lag / hitboxes / sun glare",
+                "reaction": "Even in single-player? Bold, and deeply relatable.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "break",
+                "label": "Take a deep breath and grab water",
+                "reaction": "Teach us your ways, calm sage.",
+                "vibe": "chill"
+              },
+              {
+                "id": "overlevel",
+                "label": "Leave to grind 15 levels and return as a god",
+                "reaction": "Work smarter, not harder. Pure goblin genius.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "cheese",
+            "prompt": "You discover a silly ledge where the boss can’t reach you. Honest answer:",
+            "options": [
+              {
+                "id": "abuse",
+                "label": "Rain arrows until victory — zero regrets",
+                "reaction": "If the devs didn’t patch the rock, it’s canon.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "fair",
+                "label": "Refuse and fight honorably (mostly)",
+                "reaction": "“Mostly” is doing a lot of heavy lifting there.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "once",
+                "label": "Laugh for 2 minutes, clip it, then jump down",
+                "reaction": "Content first, survival second.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "guide",
+                "label": "Probably never spotted the ledge anyway",
+                "reaction": "Too busy admiring the boss arena lighting.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "worst",
+            "prompt": "Which boss phase deserves to be banned worldwide?",
+            "options": [
+              {
+                "id": "hp",
+                "label": "Fake victory followed by a brand new health bar",
+                "reaction": "Instant emotional damage when the choir speeds up.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "adds",
+                "label": "Summoning 12 tiny minions mid-fight",
+                "reaction": "Leave me alone, I only brought a greatsword.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "cutscene",
+                "label": "Unskippable 40-second intro before every retry",
+                "reaction": "We all know that monologue by heart now.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "swamp",
+                "label": "Poison floor / tiny slippery platform arena",
+                "reaction": "Why does the floor always have to betray us?",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "malenia-rule",
+            "prompt": "When an Elden Ring boss wipes you with 1% HP left, what is your immediate next move?",
+            "options": [
+              {
+                "id": "quiet-retry",
+                "label": "Dead silence. Sprint straight back into the fog gate.",
+                "reaction": "Locked in. No blinking allowed.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "blame-roll",
+                "label": "Swear the dodge button literally did not register",
+                "reaction": "Classic input-reading allegations filed.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "re-gear",
+                "label": "Hoard three more buff potions and rethink my build",
+                "reaction": "Still not going to use the rare elixir though.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "break",
+                "label": "Pause, drink water, come back tomorrow",
+                "reaction": "Unironically the strongest boss counter.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "cheese-policy",
+            "prompt": "Be honest: how do you feel about beating an impossible boss with a cheesy strat?",
+            "options": [
+              {
+                "id": "valid",
+                "label": "If the game allows it, it counts as a win",
+                "reaction": "Victory screen says achieved. Case closed.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "pure",
+                "label": "Never — melee only, no summons, pure pain",
+                "reaction": "Your pride is forged in steel.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "funny",
+                "label": "Bonus points if it looks completely ridiculous",
+                "reaction": "Gravity wins another undefeated match.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "whatever",
+                "label": "Whatever lets me see the next area happily",
+                "reaction": "Healthy pacing approved.",
+                "vibe": "chill"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Certified Hitbox Critic",
+            "tagline": "That definitely hit you from across the map. We saw it too."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Unbothered Dodge Roller",
+            "tagline": "No controller left harmed under your watch."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "No-Hit Run Daydreamer",
+            "tagline": "You memorized the parry frame before phase two started."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Tactical Cheese Architect",
+            "tagline": "Gravity, ledges, and poison arrows are valid builds."
+          }
+        }
+      }
+    },
+    {
+      "id": "midnight-snack-rig-audit",
+      "taskKind": "survey",
+      "title": "Midnight Snack & Rig Audit",
+      "description": "A blazing-fast check-in on controller-safe snacks, questionable desk mugs, and late-night fuel.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 350,
+      "estimatedMinutes": 8,
+      "difficulty": "In-Depth",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Hollow Knight · Late-Night Poll",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 3,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Quick Poll",
+        "questions": [
+          {
+            "id": "snack",
+            "prompt": "What is the undisputed champion snack during a sweaty match?",
+            "options": [
+              {
+                "id": "chopsticks",
+                "label": "Chips eaten with chopsticks (clean gear!)",
+                "reaction": "300 IQ peripheral preservation move.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "pretzels",
+                "label": "Pretzels, popcorn, or gummy candy",
+                "reaction": "Minimal grease risk, maximum crunch energy.",
+                "vibe": "chill"
+              },
+              {
+                "id": "chaos_dust",
+                "label": "Spicy cheesy puffs straight on the controller",
+                "reaction": "Living dangerously. Wash those triggers later.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "forget",
+                "label": "Forget to eat completely for 5 hours",
+                "reaction": "Please go eat a sandwich after this survey.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "mug",
+            "prompt": "How many mysterious cups or bottles are on your desk right now?",
+            "options": [
+              {
+                "id": "zero",
+                "label": "0–1 clean water bottle only",
+                "reaction": "Hydration royalty! The rest of us are jealous.",
+                "vibe": "chill"
+              },
+              {
+                "id": "two",
+                "label": "2 (hydration water + fun beverage)",
+                "reaction": "Classic double-drink gamer equilibrium.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "museum",
+                "label": "3+ forming a small glass civilization",
+                "reaction": "They pay rent in emotional support.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "mystery",
+                "label": "I plead the fifth",
+                "reaction": "Fair. Move them before your cat does.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "lighting",
+            "prompt": "Ideal room lighting for peak focus:",
+            "options": [
+              {
+                "id": "dark",
+                "label": "Pitch black cave illuminated only by screen",
+                "reaction": "Eyes squinting at 400 nits. Respect the tradition.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "warm",
+                "label": "Warm lamp and cozy ambient glow",
+                "reaction": "Aesthetic and easy on the eyeballs.",
+                "vibe": "chill"
+              },
+              {
+                "id": "rgb",
+                "label": "Full RGB lightshow (+10 FPS scientifically)",
+                "reaction": "Red makes the PC faster, everybody knows that.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "bright",
+                "label": "Proper overhead room lighting",
+                "reaction": "Your optometrist just smiled somewhere.",
+                "vibe": "tryhard"
+              }
+            ]
+          },
+          {
+            "id": "late-night-limit",
+            "prompt": "You spot 2:15 AM on the clock mid-run in Hollow Knight. What happens?",
+            "options": [
+              {
+                "id": "one-bench",
+                "label": "Just until the next bench… then three more bosses",
+                "reaction": "Benches are legal loopholes.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "log-off",
+                "label": "Save cleanly and actually sleep",
+                "reaction": "A mythical creature walks among us.",
+                "vibe": "chill"
+              },
+              {
+                "id": "rage-clear",
+                "label": "Refuse to sleep on a loss — beat it now",
+                "reaction": "Morning-you will file a complaint.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "discord",
+                "label": "Stream it badly to one half-asleep friend",
+                "reaction": "Peak 2 AM commentary unlocked.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "desk-chaos",
+            "prompt": "How clean is your desk during a weekend marathon?",
+            "options": [
+              {
+                "id": "museum",
+                "label": "Spotless, coasters enforced, cables hidden",
+                "reaction": "Teach us your forbidden magic.",
+                "vibe": "chill"
+              },
+              {
+                "id": "mugs",
+                "label": "At least three half-empty mugs of mystery status",
+                "reaction": "Every mug has lore.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "minimal",
+                "label": "Just mouse, low-sens pad, and pure focus",
+                "reaction": "Tournament posture engaged.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "crumb-zone",
+                "label": "A battlefield of wrappers and sticky keys",
+                "reaction": "Your spacebar deserves hazard pay.",
+                "vibe": "chaos"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "RGB Danger Zone",
+            "tagline": "Your peripherals are one snack crumbs away from legend."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Cozy Desk Connoisseur",
+            "tagline": "Hydrated, warm-lit, and zero sticky spacebars."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Esports Pantry Captain",
+            "tagline": "Chopsticks out, ergonomics locked, locked-in focus."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Midnight Cave Dweller",
+            "tagline": "The monitor is your sun and the side mug is your ally."
+          }
+        }
+      }
+    },
+    {
+      "id": "loot-goblin-or-hoarder-test",
+      "taskKind": "survey",
+      "title": "Loot Goblin or Hoarder? Test",
+      "description": "Find out if you actually drink your rare potions or finish every RPG carrying 99 unused Elixirs.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 450,
+      "estimatedMinutes": 10,
+      "difficulty": "Challenge",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Baldur's Gate 3 · Inventory Audit",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 4,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Personality Quiz",
+        "questions": [
+          {
+            "id": "potion",
+            "prompt": "You find a priceless “Restores Full HP & Mana” Elixir in Chapter 1:",
+            "options": [
+              {
+                "id": "save",
+                "label": "Save it “for the final boss” (never use it)",
+                "reaction": "Credits rolling with 47 Elixirs in your pocket.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "sell",
+                "label": "Sell it immediately for shiny fashion gear",
+                "reaction": "Drip over survival. Iconic.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "use",
+                "label": "Actually drink it during a tough mid-game fight",
+                "reaction": "Rare sight! You play games as intended.",
+                "vibe": "chill"
+              },
+              {
+                "id": "calc",
+                "label": "Use it only when HP hits exactly 4% on phase 3",
+                "reaction": "Mathematically optimal panic.",
+                "vibe": "tryhard"
+              }
+            ]
+          },
+          {
+            "id": "overweight",
+            "prompt": "“You are over-encumbered and cannot run.” Your reaction:",
+            "options": [
+              {
+                "id": "crawl",
+                "label": "Slow-walk 600 meters to sell 14 rusty forks",
+                "reaction": "Every single gold coin counts. No fork left behind.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "drop",
+                "label": "Drop the cheapest junk instantly and sprint",
+                "reaction": "Decisive and wonderfully clutter-free.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "mod",
+                "label": "Install infinite carry-weight mod immediately",
+                "reaction": "Modern problems require modern sorcery.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "auto",
+                "label": "Hand it all to my poor companion NPC",
+                "reaction": "Thank you for your service, digital mule.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "fork",
+            "prompt": "Main quest door is straight ahead. Side hallway looks dimly lit:",
+            "options": [
+              {
+                "id": "side",
+                "label": "Sprint down the side hallway immediately",
+                "reaction": "What if there is a wooden chest with 3 cheese wheels?!",
+                "vibe": "goblin"
+              },
+              {
+                "id": "check_both",
+                "label": "Peek down side hallway, then return to main",
+                "reaction": "The gold-standard completionist sweep.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "main",
+                "label": "Actually follow the objective marker",
+                "reaction": "Wait… people do that on purpose?",
+                "vibe": "chill"
+              },
+              {
+                "id": "jump",
+                "label": "Try climbing the decorative wall next to it",
+                "reaction": "If you clip out of bounds, it’s free loot.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "bg3-barrels",
+            "prompt": "In Baldur's Gate 3, you find 18 empty rotten crates and one rusty spoon. What do you do?",
+            "options": [
+              {
+                "id": "loot-all",
+                "label": "Send it to camp — might be worth 2 gold later",
+                "reaction": "Camp chest now weighs 4,000 pounds.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "barrels",
+                "label": "Carry explosive barrels for a dumb boss ambush",
+                "reaction": "Barrelmancy is an honored school of magic.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "optimal",
+                "label": "Ignore junk, grab only BIS gear & scrolls",
+                "reaction": "Clean bag, ruthless efficiency.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "rp",
+                "label": "Only take items that fit my character's vibe",
+                "reaction": "Immersive roleplay king/queen.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "save-scum",
+            "prompt": "You roll a natural 1 on a crucial persuasion check. Honest answer?",
+            "options": [
+              {
+                "id": "f8",
+                "label": "My finger hit F8 before the dice stopped",
+                "reaction": "Chronomancy is basically a cantrip.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "live-it",
+                "label": "Roll with the disaster and enjoy the mess",
+                "reaction": "True tabletop spirit detected.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "inspiration",
+                "label": "Burn every inspiration point I hoarded",
+                "reaction": "Finally spent one of the four.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "laugh",
+                "label": "Laugh and see where the alternate story goes",
+                "reaction": "Zero stress, maximum narrative.",
+                "vibe": "chill"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Chaotic Fashion Merchant",
+            "tagline": "Stats are temporary; cool hats and glitches are forever."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Minimalist Backpacker",
+            "tagline": "Clean bags, clear mind, happy companion NPCs."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Optimal Loot Economist",
+            "tagline": "Zero wasted slots, zero unused buffs on the table."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Supreme Vault Dragon",
+            "tagline": "Yes, you definitely need those 84 wooden bowls just in case."
+          }
+        }
+      }
+    },
+    {
+      "id": "unpopular-gaming-hot-takes",
+      "taskKind": "survey",
+      "title": "Unpopular Gaming Hot Takes",
+      "description": "Vote on spicy gaming opinions—water levels, skipped tutorials, and whether difficulty really matters.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 550,
+      "estimatedMinutes": 12,
+      "difficulty": "Challenge",
+      "frequency": "One-time",
+      "requirements": "Complete all 6 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Red Dead Redemption 2 · Debate Poll",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": true,
+      "status": "published",
+      "sortOrder": 5,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Debate Club",
+        "questions": [
+          {
+            "id": "tutorial",
+            "prompt": "A new game opens with a 20-minute tutorial:",
+            "options": [
+              {
+                "id": "skip",
+                "label": "Mash skip and figure out controls mid-fight",
+                "reaction": "Nothing teaches dodge like panic.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "read",
+                "label": "Read every tooltip calmly like a scholar",
+                "reaction": "You actually know what the parry button does.",
+                "vibe": "chill"
+              },
+              {
+                "id": "speed",
+                "label": "Breeze through while testing jump-cancel tech",
+                "reaction": "Speedrunner instincts already warming up.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "loot",
+                "label": "Ignore instructor to break every crate in room 1",
+                "reaction": "Priorities clearly in order.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "water",
+            "prompt": "Be honest about underwater / water levels in games:",
+            "options": [
+              {
+                "id": "ban",
+                "label": "Straight to video game jail",
+                "reaction": "The bubbling air-meter sound still haunts us.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "good",
+                "label": "Honestly relaxing when the music slaps",
+                "reaction": "Brave opinion — aquatic synthwave really hits.",
+                "vibe": "chill"
+              },
+              {
+                "id": "skip_water",
+                "label": "Fine as long as swimming speed isn’t snail-tier",
+                "reaction": "Reasonable demand for humanity.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "secrets",
+                "label": "Best place to hide absurd secret chests",
+                "reaction": "Even underwater, the loot hunt continues.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "length",
+            "prompt": "Ideal length for a great single-player campaign:",
+            "options": [
+              {
+                "id": "tight",
+                "label": "10–15 unforgettable hours, zero filler",
+                "reaction": "Respecting everyone’s calendar — huge win.",
+                "vibe": "chill"
+              },
+              {
+                "id": "medium",
+                "label": "25–40 hours with juicy replayability",
+                "reaction": "Sweet spot of story and mastery.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "huge",
+                "label": "120+ hours so I can live inside it",
+                "reaction": "Goodbye sunlight, hello map markers.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "endless",
+                "label": "No ending, just pure sandbox chaos forever",
+                "reaction": "Make your own plotline with explosions.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "difficulty",
+            "prompt": "Your stance on Easy / Story mode:",
+            "options": [
+              {
+                "id": "love",
+                "label": "Love it — games are meant to be enjoyed",
+                "reaction": "10/10 wholesome gamer energy.",
+                "vibe": "chill"
+              },
+              {
+                "id": "custom",
+                "label": "Give me sliders for everything!",
+                "reaction": "High damage, generous timers, peak design.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "hard",
+                "label": "I pick Hard first, then regret it on boss #2",
+                "reaction": "Pride is an expensive debuff.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "secret",
+                "label": "Only drop difficulty if nobody is watching",
+                "reaction": "Your secret is safe in our database.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "fast-travel",
+            "prompt": "Hot take check: in massive games like Red Dead Redemption 2, should fast travel be instant?",
+            "options": [
+              {
+                "id": "cinematic",
+                "label": "Keep scenic travel — the slow pace makes the world",
+                "reaction": "Campfire sunsets never get old.",
+                "vibe": "chill"
+              },
+              {
+                "id": "instant",
+                "label": "Give me instant teleport, I have a life",
+                "reaction": "Respect for real-world clock hours.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "chaotic-ride",
+                "label": "Only ride manually so random encounters happen",
+                "reaction": "Halfway to town, accidentally started a shootout.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "collect-paths",
+                "label": "Ride everywhere once to loot every single cabin",
+                "reaction": "Map fog percentage must hit 100%.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "graphics-vs-fps",
+            "prompt": "Pick one forever: 4K photorealistic 30 FPS or crisp 1080p 144 FPS?",
+            "options": [
+              {
+                "id": "fps",
+                "label": "144 FPS always — frames win fights",
+                "reaction": "Once you see butter, you cannot go back.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "visuals",
+                "label": "Stunning lighting & atmosphere at 30–60 FPS",
+                "reaction": "Cinema mode engaged.",
+                "vibe": "chill"
+              },
+              {
+                "id": "mod-it",
+                "label": "Install 90 shaders until my PC sounds like a jet",
+                "reaction": "Frame rate is optional, ray tracing is forever.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "backlog",
+                "label": "Depends which game I just bought on sale",
+                "reaction": "Flexibly indecisive.",
+                "vibe": "goblin"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Unfiltered Hot-Take Specialist",
+            "tagline": "Your opinions could start a 400-comment forum thread."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Wholesome Vibes Diplomat",
+            "tagline": "Play how you like, love great music, skip the filler."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Systems Design Purist",
+            "tagline": "Tight pacing, snappy controls, and custom sliders please."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "120-Hour World Dweller",
+            "tagline": "If a campaign ends before 80 hours, was it even started?"
+          }
+        }
+      }
+    },
+    {
+      "id": "npc-crimes-confession-booth",
+      "taskKind": "survey",
+      "title": "NPC Crimes Confession Booth",
+      "description": "Step into the digital booth and confess every hilarious crime committed against innocent game NPCs.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 400,
+      "estimatedMinutes": 9,
+      "difficulty": "In-Depth",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Red Dead Redemption 2 · Tribunal",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 6,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Confessions",
+        "questions": [
+          {
+            "id": "quicksave",
+            "prompt": "You hit F5 (Quicksave) right before talking to a rude shopkeeper. Why?",
+            "options": [
+              {
+                "id": "test",
+                "label": "To see the chaotic dialogue option guilt-free",
+                "reaction": "Classic multiverse timeline experiment.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "barter",
+                "label": "To pass a speech check for 5% better prices",
+                "reaction": "Save-scumming economics at its finest.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "nice",
+                "label": "Actually, I pick the polite response anyway",
+                "reaction": "Protecting pixel feelings since day one.",
+                "vibe": "chill"
+              },
+              {
+                "id": "boss",
+                "label": "Just standard backup discipline before events",
+                "reaction": "Never trust an auto-save from 22 minutes ago.",
+                "vibe": "tryhard"
+              }
+            ]
+          },
+          {
+            "id": "dialogue",
+            "prompt": "When an NPC tells a long sad backstory while a marker blinks:",
+            "options": [
+              {
+                "id": "listen",
+                "label": "Listen carefully — voice actors worked hard!",
+                "reaction": "Standing ovation from every narrative designer.",
+                "vibe": "chill"
+              },
+              {
+                "id": "read_fast",
+                "label": "Read subtitles fast, then skip to the next line",
+                "reaction": "Efficiency with basic politeness intact.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "mash",
+                "label": "Mash confirm button and pray I didn’t say “yes”",
+                "reaction": "Oops, you just adopted a dragon or started a war.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "rob",
+                "label": "Crouch behind them to inspect their shelves",
+                "reaction": "Multi-tasking while listening. Very shady.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "pet",
+            "prompt": "There is a stray dog or cat in the town hub. Required action:",
+            "options": [
+              {
+                "id": "pet_now",
+                "label": "Stop everything immediately until petted",
+                "reaction": "Objectively the correct answer in any game.",
+                "vibe": "chill"
+              },
+              {
+                "id": "check_button",
+                "label": "Check if petting unlocks a hidden achievement",
+                "reaction": "Wholesome motivation meets trophy hunting.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "follow",
+                "label": "Follow it for 5 minutes hoping it leads to treasure",
+                "reaction": "Wait… did it just point at a secret cave?",
+                "vibe": "goblin"
+              },
+              {
+                "id": "parkour",
+                "label": "Jump around it in circles to test physics",
+                "reaction": "Never miss a chance to confuse the AI.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "quicksave-crime",
+            "prompt": "You quicksave right before talking to an annoying NPC. Why?",
+            "options": [
+              {
+                "id": "test-chaos",
+                "label": "Science. I need to see the worst dialogue option",
+                "reaction": "The tribunal has heard this excuse before.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "steal",
+                "label": "Checking if their pocket holds a rare key",
+                "reaction": "Pickpocket reflexes are fully wired.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "check-reward",
+                "label": "Optimizing the reward payout branch",
+                "reaction": "Best loot path mathematically guaranteed.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "just-safe",
+                "label": "Just nervous I might misclick and be rude",
+                "reaction": "Wholesome gamer confirmed.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "bounty-honor",
+            "prompt": "In moral-choice games, what does your first playthrough look like?",
+            "options": [
+              {
+                "id": "saint",
+                "label": "Absolute saint — I feel bad picking mean text",
+                "reaction": "Honor meter maxed off the chart.",
+                "vibe": "chill"
+              },
+              {
+                "id": "pragmatic",
+                "label": "Hero unless the villain offers better gear",
+                "reaction": "Morality has a loot price.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "gremlin",
+                "label": "Maximum chaos from minute one",
+                "reaction": "Every town guard knows your name.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "canon",
+                "label": "Follow whichever route unlocks the secret ending",
+                "reaction": "Wiki open on monitor two.",
+                "vibe": "tryhard"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Timeline Chaos Agent",
+            "tagline": "You save, experiment wildly, and reload like nothing happened."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Certified Good Guy Hero",
+            "tagline": "You never pick the mean dialogue choice, even in replay #4."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Dialogue Speed-Reader",
+            "tagline": "Read fast, save often, pet the dog for the achievement."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Pocket-Checking Strategist",
+            "tagline": "Every shopkeeper shelf and wandering pet holds a clue."
+          }
+        }
+      }
+    },
+    {
+      "id": "dream-indie-game-mashup",
+      "taskKind": "survey",
+      "title": "Dream Indie Game Mashup",
+      "description": "Design a ridiculously fun indie game in 30 seconds by mixing genres, art styles, and soundtracks.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 500,
+      "estimatedMinutes": 11,
+      "difficulty": "Challenge",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Hollow Knight · Indie Pitch Lab",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": true,
+      "status": "published",
+      "sortOrder": 7,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Creative Pitch",
+        "questions": [
+          {
+            "id": "mashup",
+            "prompt": "Which wild genre mashup would you wishlist instantly?",
+            "options": [
+              {
+                "id": "farm_roguelike",
+                "label": "Cozy bakery sim + high-stakes roguelike runs",
+                "reaction": "Bake croissants by day, dodge rolling pins by night.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "rhythm_souls",
+                "label": "Rhythm game + tough parry-heavy boss rush",
+                "reaction": "Parry on the snare drop? Instant bestseller.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "goose_detective",
+                "label": "Noir detective mystery starring a grumpy goose",
+                "reaction": "HONK. The butler did it. Case closed.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "train_city",
+                "label": "Relaxing flying-train builder in cloud valleys",
+                "reaction": "I can already hear the soft acoustic soundtrack.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "art",
+            "prompt": "Pick the art style that makes you click a trailer in 2 seconds:",
+            "options": [
+              {
+                "id": "pixel",
+                "label": "Crisp hand-crafted pixel art with lush lighting",
+                "reaction": "Timeless indie magic that never ages.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "cel",
+                "label": "Bold comic-book / cel-shaded action",
+                "reaction": "Every screenshot looks like a poster.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "painterly",
+                "label": "Soft watercolor / storybook painterly worlds",
+                "reaction": "Pure cozy frame-by-frame beauty.",
+                "vibe": "chill"
+              },
+              {
+                "id": "sleek",
+                "label": "Minimalist geometric high-contrast neon",
+                "reaction": "Zero clutter, pure visual clarity at 240Hz.",
+                "vibe": "tryhard"
+              }
+            ]
+          },
+          {
+            "id": "music",
+            "prompt": "What soundtrack powers the main menu?",
+            "options": [
+              {
+                "id": "lofi",
+                "label": "Dreamy lo-fi piano and gentle rain",
+                "reaction": "Players will leave the title screen open for hours.",
+                "vibe": "chill"
+              },
+              {
+                "id": "synth",
+                "label": "Pulsing retro synthwave overdrive",
+                "reaction": "Instant adrenaline before pressing Start.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "orch",
+                "label": "Dramatic choir and strings for a tiny hero",
+                "reaction": "Tiny duck, apocalyptic orchestra. Perfection.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "chiptune",
+                "label": "Catchy upbeat chiptune earworms",
+                "reaction": "You’ll be humming it at the grocery store.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "soundtrack-rule",
+            "prompt": "What instantly makes a game soundtrack unforgettable?",
+            "options": [
+              {
+                "id": "melancholy",
+                "label": "Quiet piano & strings in ruined cities",
+                "reaction": "Instant chills entering the City of Tears.",
+                "vibe": "chill"
+              },
+              {
+                "id": "choir",
+                "label": "Latin choir exploding when Phase 2 starts",
+                "reaction": "Heart rate spikes to 160 BPM.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "bizarre",
+                "label": "Wild genre mashups you never expected",
+                "reaction": "Chaos composers stay undefeated.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "collect-ost",
+                "label": "Songs I secretly buy the lossless OST for",
+                "reaction": "Soundtrack hoarder unlocked.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "replay-hook",
+            "prompt": "What makes you replay a game you already beat?",
+            "options": [
+              {
+                "id": "challenge-run",
+                "label": "Steel Soul / permadeath / speedrun challenge",
+                "reaction": "Pure adrenaline seeking.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "secrets",
+                "label": "Finding every hidden room I missed",
+                "reaction": "112% completion is a lifestyle.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "comfort",
+                "label": "It feels like coming home after a long week",
+                "reaction": "Comfort classic status earned.",
+                "vibe": "chill"
+              },
+              {
+                "id": "mods",
+                "label": "Randomizers and chaotic community mods",
+                "reaction": "Every boss replaced with chaos.",
+                "vibe": "chaos"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Indie Meme Visionary",
+            "tagline": "If it’s weird, loud, and hilarious, it hits #1 trending."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Storybook World Director",
+            "tagline": "Warm palettes, soft rain, and unforgettable calm."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Arcade Flow Architect",
+            "tagline": "Sharp silhouettes, crisp timing, and pure replay fuel."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Pixel-Art Dreamweaver",
+            "tagline": "You’re greenlighting the cozy cult classic of the decade."
+          }
+        }
+      }
+    },
+    {
+      "id": "co-op-teammate-survival-poll",
+      "taskKind": "survey",
+      "title": "Co-Op Teammate Survival Poll",
+      "description": "Every squad has a planner, a loot ninja, and someone who alerts every enemy. Which one are you?",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 450,
+      "estimatedMinutes": 10,
+      "difficulty": "In-Depth",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Helldivers 2 · Squad Analytics",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 8,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Squad Poll",
+        "questions": [
+          {
+            "id": "stealth",
+            "prompt": "The team agrees: “Quiet stealth approach, nobody shoot.” You:",
+            "options": [
+              {
+                "id": "wait",
+                "label": "Wait patiently in cover and time the takedown",
+                "reaction": "Team MVP. Your squad owes you snacks.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "trip",
+                "label": "Accidentally bump a barrel 3 seconds later",
+                "reaction": "“Oops my pinky slipped” — classic.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "loot_first",
+                "label": "Sneak straight past everyone for the shiny chest",
+                "reaction": "Solo side-mission inside a team op.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "support",
+                "label": "Hang back ready to revive whoever messes up",
+                "reaction": "The guardian angel of every lobby.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "loot_split",
+            "prompt": "A rare legendary weapon drops after a clutch fight. Who gets it?",
+            "options": [
+              {
+                "id": "fit",
+                "label": "Whoever’s build actually uses it best",
+                "reaction": "Mature, smart, and rare in the wild.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "grab",
+                "label": "Whoever clicked fastest (finder’s keepers!)",
+                "reaction": "Friendship test in progress...",
+                "vibe": "goblin"
+              },
+              {
+                "id": "pass",
+                "label": "Offer it to my friend — I’m chill with mine",
+                "reaction": "Wholesome squad glue right here.",
+                "vibe": "chill"
+              },
+              {
+                "id": "rps",
+                "label": "Duel / rock-paper-scissors for the crown",
+                "reaction": "High drama over shiny pixels.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "revive",
+            "prompt": "Your teammate goes down surrounded by 8 enemies:",
+            "options": [
+              {
+                "id": "smoke",
+                "label": "Toss smoke and execute a surgical rescue",
+                "reaction": "Action-movie hero moment unlocked.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "charge",
+                "label": "Sprint in yelling and probably join them",
+                "reaction": "Leave no friend behind (even if we both fall).",
+                "vibe": "chaos"
+              },
+              {
+                "id": "clear",
+                "label": "Calmly clear the area and pick them up safely",
+                "reaction": "Steady hands under pressure.",
+                "vibe": "chill"
+              },
+              {
+                "id": "wait_loot",
+                "label": "Grab their dropped ammo first, then revive",
+                "reaction": "Just borrowing it for safekeeping, right?",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "friendly-fire",
+            "prompt": "A teammate drops an orbital strike directly onto your extraction zone. Your verdict?",
+            "options": [
+              {
+                "id": "laugh",
+                "label": "Hilarious — salute and accept our fate",
+                "reaction": "True Super Earth morale.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "dive",
+                "label": "Frame-perfect dive behind a pebble to clutch",
+                "reaction": "Hero extract soundtrack plays.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "samples",
+                "label": "Panic because I was holding all the super samples",
+                "reaction": "The samples must survive at any cost.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "reinforce",
+                "label": "No worries, call them right back in",
+                "reaction": "MVP calm squad leader.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "comms-style",
+            "prompt": "How do you handle voice chat during a frantic boss wave?",
+            "options": [
+              {
+                "id": "callouts",
+                "label": "Crisp tactical callouts and cooldown timers",
+                "reaction": "Zero wasted syllables.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "screaming",
+                "label": "Half callouts, half pure panic screaming",
+                "reaction": "Cinema-level squad immersion.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "loot-ping",
+                "label": "Mostly pinging shiny crates and upgrades",
+                "reaction": "Priorities remain crystal clear.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "quiet-vibe",
+                "label": "Quiet pings and relaxed banter",
+                "reaction": "No tilt zone activated.",
+                "vibe": "chill"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Alarm-Tripping Wildcard",
+            "tagline": "Plans last 6 seconds around you—and everyone loves it."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Ride-or-Die Support Main",
+            "tagline": "Always reviving, always sharing healing items."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Voice-Comms Shot Caller",
+            "tagline": "Clean callouts, smart splits, clutch revives."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Fastest Click in the Squad",
+            "tagline": "Blink once and the legendary is already in your bag."
+          }
+        }
+      }
+    },
+    {
+      "id": "backlog-of-shame-check-in",
+      "taskKind": "survey",
+      "title": "Backlog of Shame Check-In",
+      "description": "A gentle, judgment-free check-in on games bought on sale that are definitely being played “soon”.",
+      "category": "Sponsored Surveys",
+      "rewardPoints": 400,
+      "estimatedMinutes": 9,
+      "difficulty": "In-Depth",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Steam Library · Sale Season Poll",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Start Survey",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 9,
+      "survey": {
+        "shortTag": "SURVEY",
+        "badgeLabel": "Sale Confessions",
+        "questions": [
+          {
+            "id": "count",
+            "prompt": "Roughly how many unplayed games are quietly staring at you right now?",
+            "options": [
+              {
+                "id": "tiny",
+                "label": "0–5 — I actually finish what I buy",
+                "reaction": "Please frame this achievement on your wall.",
+                "vibe": "chill"
+              },
+              {
+                "id": "modest",
+                "label": "6–25 — totally manageable “this year”",
+                "reaction": "Healthy optimism! One weekend at a time.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "heap",
+                "label": "26–100 — it’s a curated digital museum",
+                "reaction": "“Collection” sounds way fancier than “backlog”.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "infinite",
+                "label": "100+ — I stopped counting after last sale",
+                "reaction": "We support you in your seasonal bundle habits.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "excuse",
+            "prompt": "Favorite excuse to buy another game during a big sale:",
+            "options": [
+              {
+                "id": "cheap",
+                "label": "“It’s 75% off, I’m practically saving money!”",
+                "reaction": "Classic gamer math. Zero flaws detected.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "friends",
+                "label": "“My friends might want to play it someday”",
+                "reaction": "Spoiler: they will install it once next November.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "deck",
+                "label": "“I’ll beat it during my next vacation/flight”",
+                "reaction": "Great travel ambition, respect.",
+                "vibe": "chill"
+              },
+              {
+                "id": "goal",
+                "label": "“It’s next in my actual spreadsheet queue”",
+                "reaction": "A spreadsheet?! Bow down to the organizer.",
+                "vibe": "tryhard"
+              }
+            ]
+          },
+          {
+            "id": "replay",
+            "prompt": "When you actually have free time, what usually wins?",
+            "options": [
+              {
+                "id": "comfort",
+                "label": "Replaying the same comfort game for the 8th time",
+                "reaction": "Home is where your favorite save file is.",
+                "vibe": "chill"
+              },
+              {
+                "id": "new",
+                "label": "Starting a fresh backlog title and sticking to it",
+                "reaction": "Legendary follow-through energy.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "demo",
+                "label": "Trying 4 random free demos instead",
+                "reaction": "Variety is the spice of Steam.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "browse",
+                "label": "Scrolling the store page for 45 min, then sleeping",
+                "reaction": "Too real. We’ve all been there.",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "sale-trap",
+            "prompt": "A 90%-off sale hits a critically acclaimed game you might never launch. What happens?",
+            "options": [
+              {
+                "id": "buy-anyway",
+                "label": "Instant buy — it belongs in the vault",
+                "reaction": "Future-you will totally play it in 2029.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "wishlist",
+                "label": "Leaves it on wishlist for three more years",
+                "reaction": "A collector of patience.",
+                "vibe": "chill"
+              },
+              {
+                "id": "actually-play",
+                "label": "Only buy what I launch tonight",
+                "reaction": "Shocking financial discipline.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "gift-chaos",
+                "label": "Buy four copies so the whole squad suffers",
+                "reaction": "Zero escape for the friend group.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "unfinished-excuse",
+            "prompt": "What stops you from finishing an 80-hour RPG at hour 72?",
+            "options": [
+              {
+                "id": "side-burnout",
+                "label": "Cleared every question mark before the finale",
+                "reaction": "Map perfectionism strikes again.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "new-release",
+                "label": "A shiny new release stole my whole brain",
+                "reaction": "See you in six months, old save file.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "restartitis",
+                "label": "Wanted to reroll a cleaner build from scratch",
+                "reaction": "Act 1 has seen your face 14 times.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "saving-it",
+                "label": "Honestly didn't want the story to end yet",
+                "reaction": "Too real.",
+                "vibe": "chill"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Seasonal Bundle Collector",
+            "tagline": "Your wishlist is a force of nature during holiday sales."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Faithful Comfort Replayer",
+            "tagline": "Why gamble when your favorite world always hits?"
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Backlog Queue Tactician",
+            "tagline": "Credits actually roll on your watch. Respect."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Digital Museum Curator",
+            "tagline": "75% off is legally an investment, right?"
+          }
+        }
+      }
+    },
+    {
+      "id": "gaming-knowledge-challenge",
+      "taskKind": "survey",
+      "title": "Gaming Knowledge Challenge",
+      "description": "Test your gamer instincts across classic gaming trivia, iconic tropes, and legendary sound effects.",
+      "category": "Gaming Challenges",
+      "rewardPoints": 350,
+      "estimatedMinutes": 8,
+      "difficulty": "In-Depth",
+      "frequency": "One-time",
+      "requirements": "Complete all 5 questions to unlock your verdict and proposed LP value.",
+      "sponsorLabel": "Lootlane · Trivia Challenge",
+      "imagePath": "/assets/tasks/images-3.jpg",
+      "regionEligibility": "Global",
+      "ageRequirement": "13+",
+      "startsLabel": "Active Now",
+      "expiresLabel": "Open Season",
+      "externalUrl": "",
+      "ctaLabel": "Take Challenge",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 10,
+      "survey": {
+        "shortTag": "QUIZ",
+        "badgeLabel": "Fun Quiz",
+        "questions": [
+          {
+            "id": "konami",
+            "prompt": "Which legendary cheat sequence starts with “Up, Up, Down, Down...”?",
+            "options": [
+              {
+                "id": "k",
+                "label": "The Konami Code",
+                "reaction": "Nailed it! Extra lives energy unlocked.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "gta",
+                "label": "The Secret Taxi Code",
+                "reaction": "Close vibe, wrong arcade legend — Konami Code wins!",
+                "vibe": "chaos"
+              },
+              {
+                "id": "rpg",
+                "label": "The Infinite Potion Chant",
+                "reaction": "We wish that existed — it’s the Konami Code!",
+                "vibe": "goblin"
+              },
+              {
+                "id": "dance",
+                "label": "Victory Emote Combo",
+                "reaction": "Good guess! Classic Konami Code is the answer.",
+                "vibe": "chill"
+              }
+            ]
+          },
+          {
+            "id": "barrels",
+            "prompt": "Universal rule of gaming: what does a bright red barrel ALWAYS do?",
+            "options": [
+              {
+                "id": "boom",
+                "label": "Explode dramatically the second it’s poked",
+                "reaction": "Correct! Safety regulations never apply.",
+                "vibe": "chaos"
+              },
+              {
+                "id": "hp",
+                "label": "Drop a cozy health snack",
+                "reaction": "Only if you love risky surprises — usually boom!",
+                "vibe": "chill"
+              },
+              {
+                "id": "save",
+                "label": "Act as a peaceful checkpoint",
+                "reaction": "Not unless you want a fiery restart!",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "loot",
+                "label": "Hide rare crafting materials inside",
+                "reaction": "Stand back first before looting that one!",
+                "vibe": "goblin"
+              }
+            ]
+          },
+          {
+            "id": "save_icon",
+            "prompt": "What real-world object inspired the classic “Save Game” icon?",
+            "options": [
+              {
+                "id": "floppy",
+                "label": "A 3.5-inch floppy disk",
+                "reaction": "100%! Retro legend status confirmed.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "cassette",
+                "label": "A mini cassette tape",
+                "reaction": "Close retro era — it’s the iconic floppy disk!",
+                "vibe": "chill"
+              },
+              {
+                "id": "cart",
+                "label": "A glowing memory crystal",
+                "reaction": "Way cooler in fantasy RPGs, floppy disk IRL!",
+                "vibe": "goblin"
+              },
+              {
+                "id": "square",
+                "label": "Just a fancy square button",
+                "reaction": "Classic Gen-Z answer — it was a floppy disk!",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "genre-roots",
+            "prompt": "Which studio series popularized the bonfire-and-soul-recovery loop in modern RPGs?",
+            "options": [
+              {
+                "id": "fromsoft",
+                "label": "FromSoftware (Demon's Souls / Dark Souls / Elden Ring)",
+                "reaction": "Praise the sun — textbook knowledge.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "cozy-guess",
+                "label": "Wait, it wasn't Stardew Valley?",
+                "reaction": "Imagine losing turnips to a skeleton.",
+                "vibe": "chill"
+              },
+              {
+                "id": "goblin-guess",
+                "label": "Whichever one taught me to hoard 99 bombs",
+                "reaction": "Respectable muscle memory.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "chaos-guess",
+                "label": "The one where gravity is the real final boss",
+                "reaction": "Technically also accurate.",
+                "vibe": "chaos"
+              }
+            ]
+          },
+          {
+            "id": "coop-goty",
+            "prompt": "Baldur's Gate 3 proved players still deeply love what classic mechanic?",
+            "options": [
+              {
+                "id": "turn-based",
+                "label": "Deep turn-based tactical combat & dice rolls",
+                "reaction": "Natural 20 charisma check passed.",
+                "vibe": "tryhard"
+              },
+              {
+                "id": "cozy-camp",
+                "label": "Long camp talks and pettable companions",
+                "reaction": "Scratch gets all the pats.",
+                "vibe": "chill"
+              },
+              {
+                "id": "loot-crates",
+                "label": "Opening literally every barrel in Act 1",
+                "reaction": "Still empty. Still checking.",
+                "vibe": "goblin"
+              },
+              {
+                "id": "chaos-spells",
+                "label": "Creative ways to push bosses off cliffs",
+                "reaction": "Eldritch Blast supremacy.",
+                "vibe": "chaos"
+              }
+            ]
+          }
+        ],
+        "verdicts": {
+          "chaos": {
+            "vibe": "chaos",
+            "title": "Wild Instincts Gamer",
+            "tagline": "You shoot red barrels just to verify physics."
+          },
+          "chill": {
+            "vibe": "chill",
+            "title": "Retro Couch Historian",
+            "tagline": "Good vibes and fond memories of classic icons."
+          },
+          "tryhard": {
+            "vibe": "tryhard",
+            "title": "Trivia Hall-of-Famer",
+            "tagline": "Cheat codes, red barrels, and floppy disks — dialed in."
+          },
+          "goblin": {
+            "vibe": "goblin",
+            "title": "Lore & Easter-Egg Seeker",
+            "tagline": "Always checking behind every barrel for secret treasure."
+          }
+        }
+      }
+    }
+  ]
+}

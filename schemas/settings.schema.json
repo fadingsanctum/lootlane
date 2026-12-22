@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lootlane.local/schemas/settings.schema.json",
+  "title": "Lootlane Site Settings",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "siteTitle",
+    "siteTagline",
+    "siteSubtitle",
+    "metaDescription",
+    "pointsUnitLabel",
+    "staticModeNotice",
+    "footerText"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "siteTitle": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "siteTagline": { "type": "string", "minLength": 2, "maxLength": 120 },
+    "siteSubtitle": { "type": "string", "maxLength": 300 },
+    "metaDescription": { "type": "string", "maxLength": 200 },
+    "pointsUnitLabel": { "type": "string", "minLength": 1, "maxLength": 12 },
+    "staticModeNotice": { "type": "string", "maxLength": 400 },
+    "footerText": { "type": "string", "maxLength": 400 },
+    "contactUrl": { "type": "string", "maxLength": 300 },
+    "socialLinks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "url"],
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "url": { "type": "string", "minLength": 1, "maxLength": 300 }
+        }
+      }
+    }
+  }
+}

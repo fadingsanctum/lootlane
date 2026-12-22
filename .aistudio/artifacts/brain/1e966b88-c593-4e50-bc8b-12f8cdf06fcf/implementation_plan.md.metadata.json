@@ -1,0 +1,6 @@
+{
+  "summary": "Architecture transition plan converting Lootlane from a database-backed app to a lightweight, static, file-based React website powered by structured JSON content files and prepared for the offline Windows Lootlane Studio editor via formal schemas, a local validation CLI, and a publishing specification.",
+  "updatedAt": "2026-12-19T18:19:53.475699544Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

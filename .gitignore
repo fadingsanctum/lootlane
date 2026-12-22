@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+lootlane-studio/release/
+lootlane-studio/preview-dist/
+!lootlane-studio/build/
+lootlane-studio/build/*
+!lootlane-studio/build/icon.ico
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+backups/

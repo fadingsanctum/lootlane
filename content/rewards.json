@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "reward-1797935017782",
+      "accessType": "points",
+      "title": "SILENT HILL TOWNFALL",
+      "description": "STEAM ACCOUNT WITH SILENT HILL TOWNFALL",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/shtf-3840x2160-1024x576.png",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 1,
+      "credentials": [
+        {
+          "accountName": "tixit17",
+          "accountPassword": "cnq7DsUKBL91"
+        }
+      ]
+    },
+    {
+      "id": "reward-1797941021333",
+      "accessType": "points",
+      "title": "FORZA HORIZON 4",
+      "description": "STEAM ACCOUNT WITH FORZA HORIZON 4",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "caseyblack6h",
+          "accountPassword": "siski330JoFULTGI1994"
+        },
+        {
+          "accountName": "ddn4elu7qjn01m",
+          "accountPassword": "Mortalkombat1234x"
+        },
+        {
+          "accountName": "forzaesporarena172",
+          "accountPassword": "Safak3535"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 2
+    },
+    {
+      "id": "reward-1797941254700",
+      "accessType": "points",
+      "title": "MULTIPLE BIG GAMES",
+      "description": "Hogwarts Legacy,Red Dead Redemption 2,R.E.P.O.,Sid Meier's Civilization VI,ARK: Survival Evolved,ARK: Survival Of The,Fittest,Among Us,LEGO® Jurassic World,LEGO® MARVEL's Avengers,LEGO® The Hobbit™,Subnautica,The Witcher 3: Wild Hunt — Remastered",
+      "category": "Game Keys",
+      "pointsCost": 1000,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-1.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "GamerQueen9757",
+          "accountPassword": "P0nderous!!"
+        },
+        {
+          "accountName": "cracked_by_rumman",
+          "accountPassword": "https://discord.gg/HppRqsPpbG"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 3
+    },
+    {
+      "id": "reward-1797941570709",
+      "accessType": "points",
+      "title": "MULTIPLE AAA TITLES",
+      "description": "Alan Wake\nBatman: Arkham Asylum GOTY Edition\nDarksiders III\nBatman: Arkham City GOTY\nCyberpunk 2077\nA Plague Tale: Requiem\nThe Witcher 3: Wild Hunt — Remastered\nDead Island 2\nDetroit: Become Human\nControl Ultimate Edition\nDying Light\nMortal Kombat 11\nDevil May Cry 5\nThe Walking Dead\nThe Walking Dead: A New Frontier\nThe Walking Dead: Season Two\nThe Walking Dead: The Final Season\nMany More \nTotal Games - 125",
+      "category": "Game Keys",
+      "pointsCost": 1200,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-1.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "yadoung",
+          "accountPassword": "u-_y10_CRy"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": true,
+      "status": "published",
+      "sortOrder": 4
+    },
+    {
+      "id": "reward-1797941784891",
+      "accessType": "points",
+      "title": "SEKIRO SHADOWS DIE TWICE",
+      "description": "STEAM ACCOUNT WITH SEKIRO SHADOWS DIE TWICE",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-2.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "zhilang873",
+          "accountPassword": "Dd57367868"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 5
+    },
+    {
+      "id": "reward-1797942151573",
+      "accessType": "points",
+      "title": "MULTILPE AAA GAMES",
+      "description": "Cyberpunk 2077\nAtomic Heart\nAssetto Corsa\nDying Light 2\nDying Light: The Beast\nResident Evil: All series\nStray\nMany More\nTotal Games 415",
+      "category": "Game Keys",
+      "pointsCost": 1000,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-1.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "wtubw22122",
+          "accountPassword": "pezxz79892"
+        },
+        {
+          "accountName": "4CMOSbZO",
+          "accountPassword": "Sn6fEr8Y"
+        },
+        {
+          "accountName": "xphai60104o7",
+          "accountPassword": "5M2GSX943G6B"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 6
+    },
+    {
+      "id": "reward-1797942515327",
+      "accessType": "points",
+      "title": "GTA 5 ",
+      "description": "STEAM ACCOUNT WITH GRAND THEFT AUTO 5",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/grand-theft-auto-v-cover-art.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "xphai60104o7",
+          "accountPassword": "5M2GSX943G6B"
+        },
+        {
+          "accountName": "tofergrand1",
+          "accountPassword": "Grand@1122"
+        },
+        {
+          "accountName": "bvzln72088",
+          "accountPassword": "zsdll66748"
+        },
+        {
+          "accountName": "dcdhi038",
+          "accountPassword": "TYX8BZ7CXD2X"
+        },
+        {
+          "accountName": "hevca56989",
+          "accountPassword": "hilariousGame!989"
+        },
+        {
+          "accountName": "xphai60104o7",
+          "accountPassword": "5M2GSX943G6B"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": true,
+      "status": "published",
+      "sortOrder": 7
+    },
+    {
+      "id": "reward-1797942578081",
+      "accessType": "points",
+      "title": "RDR 2",
+      "description": "STEAM ACCOUNT WITH RED DEAD REDEMPTION 2",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-4.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "pamx36325",
+          "accountPassword": "C4C45DCBXCKF"
+        },
+        {
+          "accountName": "doubletarsier8998",
+          "accountPassword": "854769ZD2ZCY"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": true,
+      "status": "published",
+      "sortOrder": 8
+    },
+    {
+      "id": "reward-1797942650395",
+      "accessType": "points",
+      "title": "FORZA HORIZON 5",
+      "description": "STEAM ACCOUNT WITH FORZA HORIZON 5",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-6.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "yxzt46984",
+          "accountPassword": "Edindzeko2007."
+        },
+        {
+          "accountName": "smileboy21c",
+          "accountPassword": "j2c5h22!!"
+        },
+        {
+          "accountName": "maryanakartinkina87",
+          "accountPassword": "AV@GUST765!redme"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 9
+    },
+    {
+      "id": "reward-1797943019333",
+      "accessType": "points",
+      "title": "RESIDENT EVIL REQUIEM ",
+      "description": "STEAM ACCOUNT WITH RESIDENT EVIL REQUIEM",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "10 available",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-18-07-30.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "pkbwn28474",
+          "accountPassword": "rwych85203"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 10
+    },
+    {
+      "id": "reward-1797943364391",
+      "accessType": "points",
+      "title": "BLACK MYTH WUKONG ",
+      "description": "STEAM ACCOUNT WITH BLACK MYTH WUKONG",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "10 available",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/black-myth-wukong-review-n87q-1024.webp",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "joebaker3j",
+          "accountPassword": "8uz0z0bkj"
+        },
+        {
+          "accountName": "ejxj3654",
+          "accountPassword": "Justi2844&_"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 11
+    },
+    {
+      "id": "reward-1797947770225",
+      "accessType": "points",
+      "title": "CRIMSON DESERT",
+      "description": "STEAM ACCOUNT WITH CRIMSON DESERT ",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "10 available",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-9.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": " arenda9126",
+          "accountPassword": " Ytrnj275"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 12
+    },
+    {
+      "id": "reward-1797947834619",
+      "accessType": "points",
+      "title": "FORZA HORIZON 6",
+      "description": "STEAM ACCOUNT WITH FORZA HORIZON 6",
+      "category": "Game Keys",
+      "pointsCost": 600,
+      "stockLabel": "",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-10.jpg",
+      "publisherNote": "Points Unlock · 1–2 Surveys",
+      "eligibility": "Unlock with LP",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Reach the LP requirement through surveys to unlock an authorized single-user key.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "arenda9126",
+          "accountPassword": "Ytrnj275"
+        }
+      ],
+      "ctaLabel": "Unlock with LP",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 13
+    },
+    {
+      "id": "free-drop-1797940579673",
+      "accessType": "free",
+      "title": "METRO 2033 REDUX ",
+      "description": "STEAM ACCOUNT WITH METRO 2033 REDUX",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 10,
+      "imagePath": "/assets/rewards/h2x1-nswitch-metro2033redux-engb-image1600w.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "xcnrzwkb97",
+          "accountPassword": "BWa3OdCinO"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 14
+    },
+    {
+      "id": "free-drop-1797940901098",
+      "accessType": "free",
+      "title": "CALL OF DUTY MODERN WARFARE II",
+      "description": "STEAM ACCOUNT WITH CALL OF DUTY MODERN WARFARE 2",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/cortez-ka-finish-bleed-branded-cl-16x9-051722-01.webp",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "uy1ka8yb5xd1",
+          "accountPassword": "Ab123456@@"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 15
+    },
+    {
+      "id": "free-drop-1797942436965",
+      "accessType": "free",
+      "title": "RESIDENT EVIL GAMES",
+      "description": "Resident Evil 4,3,2,7,6 \nTrain sim World 5 ",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-5.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "yuffi0402",
+          "accountPassword": "playerokTovarStoreRe"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 16
+    },
+    {
+      "id": "free-drop-1797942778134",
+      "accessType": "free",
+      "title": "DYING LIGHT",
+      "description": "STEAM ACCOUNT WITH DYING LIGHT",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-7.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "jefforson1255",
+          "accountPassword": "EYD8RJT25ENB"
+        },
+        {
+          "accountName": "erusu3guyot74115522",
+          "accountPassword": "baran123baran123"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 17
+    },
+    {
+      "id": "free-drop-1797942817359",
+      "accessType": "free",
+      "title": "ASSASSIN'S CREED BLACK FLAG RESYNCED",
+      "description": "STEAM ACCOUNT WITH AC BLACK FLAG RESYNCED",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-8.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "zjyh5342",
+          "accountPassword": "LootACBF@537S"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 18
+    },
+    {
+      "id": "free-drop-1797942906354",
+      "accessType": "free",
+      "title": "RESIDENT EVIL VILLAGE",
+      "description": "STEAM ACCOUNT WITH RE VILLAGE",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-18-05-38.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "Korneevanna94",
+          "accountPassword": "gKnZprS6bcImkSfQlPEM"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 19
+    },
+    {
+      "id": "free-drop-1797942973660",
+      "accessType": "free",
+      "title": "BATTLEFIELD 6",
+      "description": "STEAM ACCOUNT WITH BATTLE FIELD 6.",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-18-06-39.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "rj2zbp5s2",
+          "accountPassword": "zxwuowrnw"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 20
+    },
+    {
+      "id": "free-drop-1797943174137",
+      "accessType": "free",
+      "title": "UNCHARTED™: Legacy of Thieves Collection",
+      "description": "STEAM ACCOUNT WITH UNCHARTED™: Legacy of Thieves Collection",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-18-09-50.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "fogmool",
+          "accountPassword": "Nutersonk43!"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 21
+    },
+    {
+      "id": "free-drop-1797943220154",
+      "accessType": "free",
+      "title": "A PLAGUE TALE: INNOCENCE",
+      "description": "STEAM ACCOUNT WITH PLAGUE TALE INNOCENCE",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-18-10-16.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "wbtq1088894",
+          "accountPassword": "steamok112233"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 22
+    },
+    {
+      "id": "free-drop-1797947478601",
+      "accessType": "free",
+      "title": "FIFA 22",
+      "description": "STEAM ACCOUNT WITH FIFA 22",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-19-21-52.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "aymen_kbc",
+          "accountPassword": "Q5hcxkMtJPeNwJ7aH6"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 23
+    },
+    {
+      "id": "free-drop-1797947937182",
+      "accessType": "free",
+      "title": "STELLAR BLADE ",
+      "description": "STEAM ACCOUNT WITH STELLAR BLADE",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-19-29-24.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "lhizo29782",
+          "accountPassword": "qcvt16479M"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 24
+    },
+    {
+      "id": "free-drop-1797948062929",
+      "accessType": "free",
+      "title": "ARMA REFORGER",
+      "description": "STEAM ACCOUNT WITH ARMA REFORGER",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-19-30-56.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "mobiletick98172",
+          "accountPassword": "2qd8hg7uhgutz0i.7vvfz"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 25
+    },
+    {
+      "id": "free-drop-1797948179548",
+      "accessType": "free",
+      "title": "GEOMETRY DASH",
+      "description": "STEAM ACCOUNT WITH GEOMETRY DASH",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-19-33-50.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "nguyengialuan20082",
+          "accountPassword": "|WrongPassword2011.|"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 26
+    },
+    {
+      "id": "free-drop-1797948242662",
+      "accessType": "free",
+      "title": "A PLAGUE TALE REQUIEM",
+      "description": "STEAM ACCOUNT WITH A PLAGUE TALE REQUIEM",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/photo-2026-12-22-19-33-25.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "largecaribou3324",
+          "accountPassword": "c6fc0ca33d154df11!aZ"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 27
+    },
+    {
+      "id": "free-drop-1797949751112",
+      "accessType": "free",
+      "title": "HOLLOW NIGHT",
+      "description": "STEAM ACCOUNT WITH HOLLOW NIGHT",
+      "category": "Free Claims",
+      "pointsCost": 0,
+      "stockLabel": "No survey needed",
+      "stockCount": 0,
+      "imagePath": "/assets/rewards/images-11.jpg",
+      "publisherNote": "Official Giveaway · No Survey Required",
+      "eligibility": "Open to all visitors",
+      "regionEligibility": "Global (PC)",
+      "expiresLabel": "Open Window",
+      "distributionInstructions": "Claim directly through the official partner giveaway link. Never asks for passwords.",
+      "termsSummary": "Authorized digital keys, gift cards, and official giveaway links only. No shared accounts or passwords.",
+      "externalUrl": "",
+      "credentials": [
+        {
+          "accountName": "puremalte",
+          "accountPassword": "SY4BC2Z2AX42"
+        }
+      ],
+      "ctaLabel": "Claim Free Drop",
+      "featured": false,
+      "status": "published",
+      "sortOrder": 28
+    }
+  ]
+}

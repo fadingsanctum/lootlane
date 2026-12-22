@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lootlane.local/schemas/homepage.schema.json",
+  "title": "Lootlane Homepage Section Configuration",
+  "description": "Ordered configuration of predefined homepage sections. Does not permit arbitrary HTML or layout changes.",
+  "type": "object",
+  "required": ["schemaVersion", "sections"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "sectionKey",
+          "sectionType",
+          "enabled",
+          "sortOrder",
+          "title",
+          "description",
+          "buttonLabel",
+          "buttonLink",
+          "selectedIds"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "sectionKey": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "sectionType": {
+            "type": "string",
+            "enum": [
+              "hero_banner",
+              "announcement_banner",
+              "free_claims",
+              "points_rewards",
+              "featured_rewards",
+              "available_tasks",
+              "special_offers",
+              "trending_rewards",
+              "seasonal_events",
+              "how_lootlane_works"
+            ]
+          },
+          "enabled": { "type": "boolean" },
+          "sortOrder": { "type": "integer", "minimum": 0 },
+          "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+          "description": { "type": "string", "maxLength": 500 },
+          "kickerText": { "type": "string", "maxLength": 80 },
+          "buttonLabel": { "type": "string", "maxLength": 40 },
+          "buttonLink": { "type": "string", "maxLength": 300 },
+          "secondaryButtonLabel": { "type": "string", "maxLength": 40 },
+          "secondaryButtonLink": { "type": "string", "maxLength": 300 },
+          "imagePath": { "type": "string", "maxLength": 300 },
+          "slides": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "title", "description"],
+              "additionalProperties": false,
+              "properties": {
+                "id": { "type": "string", "minLength": 1, "maxLength": 100 },
+                "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+                "description": { "type": "string", "maxLength": 500 },
+                "kickerText": { "type": "string", "maxLength": 80 },
+                "badgeText": { "type": "string", "maxLength": 80 },
+                "buttonLabel": { "type": "string", "maxLength": 40 },
+                "buttonLink": { "type": "string", "maxLength": 300 },
+                "secondaryButtonLabel": { "type": "string", "maxLength": 40 },
+                "secondaryButtonLink": { "type": "string", "maxLength": 300 },
+                "imagePath": { "type": "string", "maxLength": 300 }
+              }
+            }
+          },
+          "spotlightTitle": { "type": "string", "maxLength": 80 },
+          "spotlightButtonLabel": { "type": "string", "maxLength": 40 },
+          "spotlightButtonLink": { "type": "string", "maxLength": 300 },
+          "spotlightEventIds": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "selectedIds": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}
